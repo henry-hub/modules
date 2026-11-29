@@ -1,4 +1,4 @@
-> **ARCHIVED（2026-11-29）**：本仓库已归档，不再接受功能更新。IHub 战略 v4 将业务模块移出主线，保留只读历史与已发布依赖坐标；仅在有安全问题时做最小修复。后续能力沉淀见 [agents](https://github.com/henry-hub/agents)。
+> **ARCHIVED（2026-11-29）**：本仓库已归档，不再接受功能更新。IHub 战略 v4 将业务模块移出主线，保留只读历史与已发布依赖坐标；仅在有安全问题时做最小修复。后续能力沉淀见 [agents](https://github.com/ihub-pub/agents)。
 >
 > English: This repository is archived as of 2026-11-29. No new features; read-only history and published coordinates remain available.
 
